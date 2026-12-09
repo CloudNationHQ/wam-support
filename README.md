@@ -17,6 +17,13 @@ Full documentation is available at **[wam.cloudnation.nl](https://wam.cloudnatio
 | Release Notes | [wam.cloudnation.nl/release-notes](https://wam.cloudnation.nl/release-notes) |
 | WAM MCP | [wam.cloudnation.nl/wam-mcp](https://wam.cloudnation.nl/wam-mcp) |
 
+## AI instructions
+
+The WAM AI conventions are maintained in
+[cn-storm-troopers](https://github.com/CloudNationHQ/cn-storm-troopers/blob/main/standards/wam/CLAUDE.md),
+which requires access to the private repository. Copies are synchronized to
+WAM repositories; see those repositories for their review instructions.
+
 ## Raising Issues
 
 Issues, feature requests, and bugs for a **specific module** should be raised in that module's repository directly.
